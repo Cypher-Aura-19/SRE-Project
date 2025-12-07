@@ -1,0 +1,64 @@
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {1.1}{\ignorespaces Summary of Reengineering Achievements}}{10}{table.caption.1}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {2.1}{\ignorespaces Legacy Java Source Files Inventory}}{11}{table.2.1}%
+\contentsline {table}{\numberline {2.2}{\ignorespaces Legacy Database Files (.txt)}}{12}{table.caption.2}%
+\contentsline {table}{\numberline {2.3}{\ignorespaces Asset Classification Summary}}{14}{table.caption.4}%
+\contentsline {table}{\numberline {2.4}{\ignorespaces Legacy System Libraries}}{14}{table.caption.5}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {4.1}{\ignorespaces Code Smells Summary and Assignment}}{21}{table.4.1}%
+\contentsline {table}{\numberline {4.2}{\ignorespaces Data Smells Summary and Assignment}}{22}{table.4.2}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {5.1}{\ignorespaces Codebase Size Metrics}}{57}{table.caption.12}%
+\contentsline {table}{\numberline {5.2}{\ignorespaces Cyclomatic Complexity Comparison}}{58}{table.caption.13}%
+\contentsline {table}{\numberline {5.3}{\ignorespaces Cognitive Complexity Analysis}}{58}{table.caption.14}%
+\contentsline {table}{\numberline {5.4}{\ignorespaces Coupling Metrics Comparison}}{58}{table.caption.15}%
+\contentsline {table}{\numberline {5.5}{\ignorespaces Cohesion Metrics Comparison}}{59}{table.caption.16}%
+\contentsline {table}{\numberline {5.6}{\ignorespaces Maintainability Index Comparison}}{60}{table.caption.17}%
+\contentsline {table}{\numberline {5.7}{\ignorespaces Method Length Statistics}}{60}{table.caption.18}%
+\contentsline {table}{\numberline {5.8}{\ignorespaces Nesting Depth Comparison}}{62}{table.caption.19}%
+\contentsline {table}{\numberline {5.9}{\ignorespaces Code Duplication Metrics}}{62}{table.caption.20}%
+\contentsline {table}{\numberline {5.10}{\ignorespaces Type Safety Comparison}}{63}{table.caption.21}%
+\contentsline {table}{\numberline {5.11}{\ignorespaces Error Handling Comparison}}{64}{table.caption.22}%
+\contentsline {table}{\numberline {5.12}{\ignorespaces Security Vulnerability Analysis}}{66}{table.caption.23}%
+\contentsline {table}{\numberline {5.13}{\ignorespaces Dependency Comparison}}{66}{table.caption.24}%
+\contentsline {table}{\numberline {5.14}{\ignorespaces Overall Static Analysis Summary}}{67}{table.caption.25}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {6.1}{\ignorespaces Code Complexity Comparison}}{71}{table.caption.26}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {7.1}{\ignorespaces Employee Data Migration Mapping}}{76}{table.7.1}%
+\contentsline {table}{\numberline {7.2}{\ignorespaces Item Data Migration Mapping}}{76}{table.7.2}%
+\contentsline {table}{\numberline {7.3}{\ignorespaces Foreign Key Relationships}}{77}{table.caption.28}%
+\contentsline {table}{\numberline {7.4}{\ignorespaces Unique Constraints}}{78}{table.caption.29}%
+\contentsline {table}{\numberline {7.5}{\ignorespaces Data Restructuring Benefits}}{78}{table.caption.30}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {8.1}{\ignorespaces Page Components}}{83}{table.caption.34}%
+\contentsline {table}{\numberline {8.2}{\ignorespaces API Routes}}{83}{table.caption.35}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {9.1}{\ignorespaces Reengineering Project Timeline}}{89}{table.caption.41}%
+\contentsline {table}{\numberline {9.2}{\ignorespaces Risk Analysis and Mitigation}}{91}{table.9.2}%
+\contentsline {table}{\numberline {9.3}{\ignorespaces Required Environment Variables}}{92}{table.caption.42}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {11.1}{\ignorespaces Comprehensive Risk Analysis}}{109}{table.11.1}%
+\contentsline {table}{\numberline {11.2}{\ignorespaces Testing Strategy Overview}}{110}{table.caption.43}%
+\contentsline {table}{\numberline {11.3}{\ignorespaces Functional Verification Checklist}}{113}{table.11.3}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {12.1}{\ignorespaces Comprehensive Architecture Comparison}}{114}{table.12.1}%
+\contentsline {table}{\numberline {12.2}{\ignorespaces Legacy to Reengineered Component Mapping}}{115}{table.12.2}%
+\contentsline {table}{\numberline {12.3}{\ignorespaces Design Pattern Evolution}}{116}{table.caption.45}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {13.1}{\ignorespaces Team Members}}{119}{table.caption.46}%
+\contentsline {table}{\numberline {13.2}{\ignorespaces Work Distribution by Phase}}{119}{table.13.2}%
+\contentsline {table}{\numberline {13.3}{\ignorespaces Talha Rizwan - Task Details}}{120}{table.caption.47}%
+\contentsline {table}{\numberline {13.4}{\ignorespaces Ibrahim Kayani - Task Details}}{120}{table.caption.48}%
+\contentsline {table}{\numberline {13.5}{\ignorespaces Zaid Masood - Task Details}}{121}{table.caption.49}%
+\contentsline {table}{\numberline {13.6}{\ignorespaces Refactoring Summary}}{121}{table.caption.50}%
+\contentsline {table}{\numberline {13.7}{\ignorespaces Team Contribution Verification}}{122}{table.caption.51}%
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {14.1}{\ignorespaces Summary of Key Improvements}}{124}{table.caption.53}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {B.1}{\ignorespaces Default Login Credentials}}{129}{table.caption.54}%
+\addvspace {10\p@ }

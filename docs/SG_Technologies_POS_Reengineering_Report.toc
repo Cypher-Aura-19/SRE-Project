@@ -1,0 +1,219 @@
+\contentsline {chapter}{\numberline {1}Executive Summary}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Project Overview}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Project Objectives}{9}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Key Achievements}{10}{section.1.3}%
+\contentsline {chapter}{\numberline {2}Inventory Analysis}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Overview}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Source Code Assets}{11}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Java Source Files}{11}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Database Files}{12}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Dependency Map}{13}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Asset Classification Summary}{14}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Libraries and Dependencies}{14}{section.2.5}%
+\contentsline {chapter}{\numberline {3}Document Restructuring}{15}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Legacy Documentation Issues}{15}{section.3.1}%
+\contentsline {section}{\numberline {3.2}New Documentation Structure}{15}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Documentation Components}{15}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Architecture Documentation}{15}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Data Model Documentation}{16}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Diagram Documentation}{16}{subsection.3.3.3}%
+\contentsline {chapter}{\numberline {4}Reverse Engineering}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Overview}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Recovered Design Patterns}{17}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Singleton Pattern (Inventory.java)}{17}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Template Method Pattern (PointOfSale.java)}{17}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Recovered Workflows}{18}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Authentication Flow}{18}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Sale Transaction Flow}{18}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Rental Transaction Flow}{19}{subsection.4.3.3}%
+\contentsline {section}{\numberline {4.4}Recovered Data Structures}{21}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Employee Record Format}{21}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Item Record Format}{21}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Customer Rental Record Format}{21}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}Identified Code Smells - Summary}{21}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Identified Data Smells - Summary}{21}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Detailed Code Smell Rectification}{22}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Talha Rizwan (22i-2539) - Code Smell Rectifications}{22}{subsection.4.7.1}%
+\contentsline {subsubsection}{Smell 1: Large Class (Bloaters)}{22}{subsection.4.7.1}%
+\contentsline {subsubsection}{Smell 2: Switch Statements (Object-Orientation Abusers)}{26}{lstnumber.4.4.79}%
+\contentsline {subsubsection}{Smell 3: Shotgun Surgery (Change Preventers)}{28}{lstnumber.4.6.36}%
+\contentsline {subsection}{\numberline {4.7.2}Ibrahim Kayani (22i-2686) - Code Smell Rectifications}{29}{subsection.4.7.2}%
+\contentsline {subsubsection}{Smell 1: Duplicate Code (Bloaters)}{29}{subsection.4.7.2}%
+\contentsline {subsubsection}{Smell 2: Data Clumps (Bloaters)}{31}{lstnumber.4.11.26}%
+\contentsline {subsubsection}{Smell 3: Long Methods (Bloaters)}{34}{lstnumber.4.13.52}%
+\contentsline {subsection}{\numberline {4.7.3}Zaid Masood (22i-8793) - Code Smell Rectifications}{36}{subsection.4.7.3}%
+\contentsline {subsubsection}{Smell 1: Inappropriate Intimacy (Couplers)}{36}{subsection.4.7.3}%
+\contentsline {subsubsection}{Smell 2: Primitive Obsession (Bloaters)}{39}{lstnumber.4.17.53}%
+\contentsline {subsubsection}{Smell 3: Dead Code (Dispensables)}{41}{lstnumber.4.19.46}%
+\contentsline {section}{\numberline {4.8}Detailed Data Smell Rectification}{43}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Talha Rizwan (22i-2539) - Data Smell Rectifications}{43}{subsection.4.8.1}%
+\contentsline {subsubsection}{Data Smell 1: Sensitive Data Unencrypted (Security Smell)}{43}{subsection.4.8.1}%
+\contentsline {subsubsection}{Data Smell 2: Missing Constraints (Integrity Smell)}{44}{lstnumber.4.24.9}%
+\contentsline {subsubsection}{Data Smell 3: Data Type Mismatch (Data Type Smell)}{45}{lstnumber.4.26.15}%
+\contentsline {subsection}{\numberline {4.8.2}Ibrahim Kayani (22i-2686) - Data Smell Rectifications}{46}{subsection.4.8.2}%
+\contentsline {subsubsection}{Data Smell 1: No Referential Integrity (Structural Smell)}{46}{subsection.4.8.2}%
+\contentsline {subsubsection}{Data Smell 2: Denormalized Data / Non-Atomic Fields (Structural Smell)}{47}{lstnumber.4.30.25}%
+\contentsline {subsubsection}{Data Smell 3: Inconsistent Date Formats (Data Quality Smell)}{48}{lstnumber.4.32.32}%
+\contentsline {subsection}{\numberline {4.8.3}Zaid Masood (22i-8793) - Data Smell Rectifications}{49}{subsection.4.8.3}%
+\contentsline {subsubsection}{Data Smell 1: Redundant Data (Redundancy Smell)}{49}{subsection.4.8.3}%
+\contentsline {subsubsection}{Data Smell 2: Lack of Audit Trail (Security Smell)}{50}{lstnumber.4.36.29}%
+\contentsline {subsubsection}{Data Smell 3: Ambiguous Column Names / Missing Metadata (Naming Smell)}{52}{lstnumber.4.38.37}%
+\contentsline {section}{\numberline {4.9}Legacy System Diagrams}{54}{section.4.9}%
+\contentsline {chapter}{\numberline {5}Static Analysis: Legacy vs Reengineered System}{57}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Overview}{57}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Codebase Size Comparison}{57}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Complexity Metrics Analysis}{57}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Cyclomatic Complexity}{57}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Cognitive Complexity}{58}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Code Quality Metrics}{58}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Coupling Analysis}{58}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Cohesion Analysis}{59}{subsection.5.4.2}%
+\contentsline {section}{\numberline {5.5}Maintainability Index}{60}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Method Length Analysis}{60}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Nesting Depth Analysis}{61}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Code Duplication Analysis}{62}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Type Safety Analysis}{63}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Error Handling Analysis}{64}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Security Static Analysis}{66}{section.5.11}%
+\contentsline {section}{\numberline {5.12}Dependency Analysis}{66}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Static Analysis Summary}{67}{section.5.13}%
+\contentsline {section}{\numberline {5.14}Recommendations from Static Analysis}{67}{section.5.14}%
+\contentsline {chapter}{\numberline {6}Code Restructuring}{69}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Overview}{69}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Major Refactorings Applied}{69}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Extract Business Logic from UI}{69}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Replace Inheritance with Composition}{69}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Introduce Constants}{70}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}Apply Single Responsibility Principle}{70}{subsection.6.2.4}%
+\contentsline {section}{\numberline {6.3}Complexity Reduction Metrics}{71}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Design Patterns Applied in Reengineered System}{71}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Singleton Pattern (Prisma Client)}{71}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Repository Pattern (via Prisma ORM)}{71}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Factory Pattern (API Responses)}{71}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Strategy Pattern (Payment Processing)}{72}{subsection.6.4.4}%
+\contentsline {subsection}{\numberline {6.4.5}Observer Pattern (React Hooks)}{72}{subsection.6.4.5}%
+\contentsline {subsection}{\numberline {6.4.6}MVC Pattern (Next.js Structure)}{72}{subsection.6.4.6}%
+\contentsline {chapter}{\numberline {7}Data Restructuring}{73}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Overview}{73}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Legacy Data Structure Analysis}{73}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}File-Based Storage Issues}{73}{subsection.7.2.1}%
+\contentsline {subsubsection}{employeeDatabase.txt}{73}{subsection.7.2.1}%
+\contentsline {subsubsection}{itemDatabase.txt}{73}{subsection.7.2.1}%
+\contentsline {subsubsection}{userDatabase.txt}{74}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Normalized Database Schema}{74}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Prisma Schema Definition}{74}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}Data Migration Mapping}{76}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Normalization Analysis}{77}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}First Normal Form (1NF)}{77}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Second Normal Form (2NF)}{77}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Third Normal Form (3NF)}{77}{subsection.7.5.3}%
+\contentsline {section}{\numberline {7.6}Data Integrity Constraints}{77}{section.7.6}%
+\contentsline {subsection}{\numberline {7.6.1}Primary Keys}{77}{subsection.7.6.1}%
+\contentsline {subsection}{\numberline {7.6.2}Foreign Keys}{77}{subsection.7.6.2}%
+\contentsline {subsection}{\numberline {7.6.3}Unique Constraints}{78}{subsection.7.6.3}%
+\contentsline {section}{\numberline {7.7}Benefits of Restructured Data}{78}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Forward Engineering}{79}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Overview}{79}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Technology Selection and Justification}{79}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Programming Language: TypeScript}{79}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}Framework: Next.js 14 with React}{79}{subsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.2.3}Database: SQLite with Prisma ORM}{80}{subsection.8.2.3}%
+\contentsline {subsection}{\numberline {8.2.4}Styling: Tailwind CSS}{80}{subsection.8.2.4}%
+\contentsline {subsection}{\numberline {8.2.5}Validation: Zod}{80}{subsection.8.2.5}%
+\contentsline {subsection}{\numberline {8.2.6}Authentication: JWT with bcrypt}{80}{subsection.8.2.6}%
+\contentsline {section}{\numberline {8.3}Reengineered Architecture}{81}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Layered Architecture}{81}{subsection.8.3.1}%
+\contentsline {subsubsection}{Presentation Layer}{81}{figure.caption.32}%
+\contentsline {subsubsection}{API Layer}{82}{figure.caption.32}%
+\contentsline {subsubsection}{Business Logic Layer}{82}{figure.caption.32}%
+\contentsline {subsubsection}{Data Access Layer}{82}{figure.caption.32}%
+\contentsline {section}{\numberline {8.4}Component Structure}{83}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Page Components}{83}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}API Routes}{83}{subsection.8.4.2}%
+\contentsline {section}{\numberline {8.5}Reengineered Workflows}{84}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Sequence Diagrams}{86}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Module Structure}{88}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Security Architecture}{88}{section.8.8}%
+\contentsline {subsection}{\numberline {8.8.1}Authentication}{88}{subsection.8.8.1}%
+\contentsline {subsection}{\numberline {8.8.2}Password Security}{88}{subsection.8.8.2}%
+\contentsline {subsection}{\numberline {8.8.3}Authorization}{88}{subsection.8.8.3}%
+\contentsline {subsection}{\numberline {8.8.4}Input Validation}{88}{subsection.8.8.4}%
+\contentsline {chapter}{\numberline {9}Reengineering Plan \& Migration}{89}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Reengineering Timeline}{89}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Migration Strategy}{89}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Data Migration Plan}{89}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Migration Script Example}{90}{subsection.9.2.2}%
+\contentsline {section}{\numberline {9.3}Risk Analysis}{91}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Deployment Instructions}{92}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Prerequisites}{92}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}Installation Steps}{92}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Environment Variables}{92}{subsection.9.4.3}%
+\contentsline {chapter}{\numberline {10}Refactoring Documentation}{93}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Talha Rizwan (22i-2539) - Refactorings}{93}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Refactoring 1: Extract Authentication Module}{93}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Refactoring 2: Replace File I/O with ORM}{95}{subsection.10.1.2}%
+\contentsline {subsection}{\numberline {10.1.3}Refactoring 3: Introduce Validation Layer}{96}{subsection.10.1.3}%
+\contentsline {section}{\numberline {10.2}Ibrahim Kayani (22i-2686) - Refactorings}{98}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Refactoring 1: Extract Business Calculations}{98}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}Refactoring 2: Replace Inheritance with Composition}{99}{subsection.10.2.2}%
+\contentsline {subsection}{\numberline {10.2.3}Refactoring 3: Introduce API Response Factory}{101}{subsection.10.2.3}%
+\contentsline {section}{\numberline {10.3}Zaid Masood (22i-8793) - Refactorings}{103}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Refactoring 1: Modernize UI Architecture}{103}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Refactoring 2: Implement Custom Authentication Hook}{105}{subsection.10.3.2}%
+\contentsline {subsection}{\numberline {10.3.3}Refactoring 3: Create Reusable UI Component Library}{107}{subsection.10.3.3}%
+\contentsline {chapter}{\numberline {11}Risk Analysis \& Testing}{109}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Risk Analysis}{109}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}Identified Risks}{109}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}Risk Mitigation Implementation}{110}{subsection.11.1.2}%
+\contentsline {subsubsection}{Data Integrity}{110}{subsection.11.1.2}%
+\contentsline {subsubsection}{Security Measures}{110}{subsection.11.1.2}%
+\contentsline {subsubsection}{Availability}{110}{subsection.11.1.2}%
+\contentsline {section}{\numberline {11.2}Testing Strategy}{110}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Testing Levels}{110}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Unit Test Examples}{110}{subsection.11.2.2}%
+\contentsline {subsection}{\numberline {11.2.3}Integration Test Examples}{112}{subsection.11.2.3}%
+\contentsline {subsection}{\numberline {11.2.4}Functional Verification}{113}{subsection.11.2.4}%
+\contentsline {chapter}{\numberline {12}Dual Documentation: Legacy vs Reengineered}{114}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Architecture Comparison}{114}{section.12.1}%
+\contentsline {subsection}{\numberline {12.1.1}Detailed Comparison Table}{114}{subsection.12.1.1}%
+\contentsline {section}{\numberline {12.2}Component Mapping}{115}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Design Pattern Mapping}{116}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Data Schema Comparison}{116}{section.12.4}%
+\contentsline {subsection}{\numberline {12.4.1}Legacy Data Format}{116}{subsection.12.4.1}%
+\contentsline {subsection}{\numberline {12.4.2}Reengineered Schema}{116}{subsection.12.4.2}%
+\contentsline {section}{\numberline {12.5}Justification of Changes}{117}{section.12.5}%
+\contentsline {subsection}{\numberline {12.5.1}Why Web-Based Architecture?}{117}{subsection.12.5.1}%
+\contentsline {subsection}{\numberline {12.5.2}Why Relational Database?}{117}{subsection.12.5.2}%
+\contentsline {subsection}{\numberline {12.5.3}Why TypeScript?}{117}{subsection.12.5.3}%
+\contentsline {subsection}{\numberline {12.5.4}Why JWT Authentication?}{118}{subsection.12.5.4}%
+\contentsline {chapter}{\numberline {13}Work Distribution \& Team Contribution}{119}{chapter.13}%
+\contentsline {section}{\numberline {13.1}Team Composition}{119}{section.13.1}%
+\contentsline {section}{\numberline {13.2}Phase-wise Contribution}{119}{section.13.2}%
+\contentsline {section}{\numberline {13.3}Detailed Task Assignment}{120}{section.13.3}%
+\contentsline {subsection}{\numberline {13.3.1}Talha Rizwan (22i-2539)}{120}{subsection.13.3.1}%
+\contentsline {subsection}{\numberline {13.3.2}Ibrahim Kayani (22i-2686)}{120}{subsection.13.3.2}%
+\contentsline {subsection}{\numberline {13.3.3}Zaid Masood (22i-8793)}{121}{subsection.13.3.3}%
+\contentsline {section}{\numberline {13.4}Refactoring Summary by Member}{121}{section.13.4}%
+\contentsline {section}{\numberline {13.5}Contribution Verification}{122}{section.13.5}%
+\contentsline {section}{\numberline {13.6}Signatures}{122}{section.13.6}%
+\contentsline {chapter}{\numberline {14}Conclusion}{123}{chapter.14}%
+\contentsline {section}{\numberline {14.1}Summary of Achievements}{123}{section.14.1}%
+\contentsline {section}{\numberline {14.2}Key Improvements}{124}{section.14.2}%
+\contentsline {section}{\numberline {14.3}Functional Preservation}{124}{section.14.3}%
+\contentsline {section}{\numberline {14.4}Lessons Learned}{124}{section.14.4}%
+\contentsline {section}{\numberline {14.5}Future Recommendations}{125}{section.14.5}%
+\contentsline {section}{\numberline {14.6}Final Remarks}{125}{section.14.6}%
+\contentsline {chapter}{\numberline {A}Project Structure}{126}{appendix.A}%
+\contentsline {chapter}{\numberline {B}Environment Setup}{128}{appendix.B}%
+\contentsline {section}{\numberline {B.1}Prerequisites}{128}{section.B.1}%
+\contentsline {section}{\numberline {B.2}Installation}{128}{section.B.2}%
+\contentsline {section}{\numberline {B.3}Default Credentials}{129}{section.B.3}%
+\contentsline {chapter}{\numberline {C}API Reference}{130}{appendix.C}%
+\contentsline {section}{\numberline {C.1}Authentication}{130}{section.C.1}%
+\contentsline {subsection}{\numberline {C.1.1}POST /api/auth/login}{130}{subsection.C.1.1}%
+\contentsline {subsection}{\numberline {C.1.2}POST /api/auth/logout}{130}{subsection.C.1.2}%
+\contentsline {section}{\numberline {C.2}Employees}{131}{section.C.2}%
+\contentsline {subsection}{\numberline {C.2.1}GET /api/employees}{131}{subsection.C.2.1}%
+\contentsline {subsection}{\numberline {C.2.2}POST /api/employees}{131}{subsection.C.2.2}%
+\contentsline {section}{\numberline {C.3}Sales}{131}{section.C.3}%
+\contentsline {subsection}{\numberline {C.3.1}POST /api/sales}{131}{subsection.C.3.1}%

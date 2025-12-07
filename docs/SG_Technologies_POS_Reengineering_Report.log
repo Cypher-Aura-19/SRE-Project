@@ -1,0 +1,1782 @@
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.12.6)  7 DEC 2025 15:45
+entering extended mode
+ restricted \write18 enabled.
+ %&-line parsing enabled.
+**./SG_Technologies_POS_Reengineering_Report.tex
+(SG_Technologies_POS_Reengineering_Report.tex
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\report.cls
+Document Class: report 2023/05/17 v1.4n Standard LaTeX document class
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\size12.clo
+File: size12.clo 2023/05/17 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count187
+\c@chapter=\count188
+\c@section=\count189
+\c@subsection=\count190
+\c@subsubsection=\count191
+\c@paragraph=\count192
+\c@subparagraph=\count193
+\c@figure=\count194
+\c@table=\count195
+\abovecaptionskip=\skip48
+\belowcaptionskip=\skip49
+\bibindent=\dimen140
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2021/02/14 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks19
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2022/02/03 v1.0f TeX engine tests
+))
+\Gm@cnth=\count196
+\Gm@cntv=\count197
+\c@Gm@tempcnt=\count198
+\Gm@bindingoffset=\dimen141
+\Gm@wd@mp=\dimen142
+\Gm@odd@mp=\dimen143
+\Gm@even@mp=\dimen144
+\Gm@layoutwidth=\dimen145
+\Gm@layoutheight=\dimen146
+\Gm@layouthoffset=\dimen147
+\Gm@layoutvoffset=\dimen148
+\Gm@dimlist=\toks20
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: pdftex.def on input line 107.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+File: pdftex.def 2022/09/22 v1.2b Graphics/color driver for pdftex
+))
+\Gin@req@height=\dimen149
+\Gin@req@width=\dimen150
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen151
+\lightrulewidth=\dimen152
+\cmidrulewidth=\dimen153
+\belowrulesep=\dimen154
+\belowbottomsep=\dimen155
+\aboverulesep=\dimen156
+\abovetopsep=\dimen157
+\cmidrulesep=\dimen158
+\cmidrulekern=\dimen159
+\defaultaddspace=\dimen160
+\@cmidla=\count199
+\@cmidlb=\count266
+\@aboverulesep=\dimen161
+\@belowrulesep=\dimen162
+\@thisruleclass=\count267
+\@lastruleclass=\count268
+\@thisrulewidth=\dimen163
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2023-11-01 v4.19 Multi-page Table package (DPC)
+\LTleft=\skip50
+\LTright=\skip51
+\LTpre=\skip52
+\LTpost=\skip53
+\LTchunksize=\count269
+\LTcapwidth=\dimen164
+\LT@head=\box51
+\LT@firsthead=\box52
+\LT@foot=\box53
+\LT@lastfoot=\box54
+\LT@gbox=\box55
+\LT@cols=\count270
+\LT@rows=\count271
+\c@LT@tables=\count272
+\c@LT@chunks=\count273
+\LT@p@ftn=\toks21
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2023/10/16 v2.5g Tabular extension package (FMi)
+\col@sep=\dimen165
+\ar@mcellbox=\box56
+\extrarowheight=\dimen166
+\NC@list=\toks22
+\extratabsurround=\skip54
+\backup@length=\skip55
+\ar@cellbox=\box57
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip56
+\multirow@cntb=\count274
+\multirow@dima=\skip57
+\bigstrutjot=\dimen167
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2023/11/15 v3.01 LaTeX color extensions (UK)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: pdftex.def on input line 274.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1350.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1354.
+Package xcolor Info: Model `RGB' extended on input line 1366.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1368.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1371.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1372.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1373.
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+\lst@mode=\count275
+\lst@gtempboxa=\box58
+\lst@token=\toks23
+\lst@length=\count276
+\lst@currlwidth=\dimen168
+\lst@column=\count277
+\lst@pos=\count278
+\lst@lostspace=\dimen169
+\lst@width=\dimen170
+\lst@newlines=\count279
+\lst@lineno=\count280
+\lst@maxwidth=\dimen171
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+File: lstmisc.sty 2023/02/27 1.9 (Carsten Heinz)
+\c@lstnumber=\count281
+\lst@skipnumbers=\count282
+\lst@framebox=\box59
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+File: listings.cfg 2023/02/27 1.9 listings configuration
+))
+Package: listings 2023/02/27 1.9 (Carsten Heinz)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2023-11-26 v7.01g Hypertext links for LaTeX
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+ (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode found.
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/letltxmacro\letltxmacro.
+sty
+Package: letltxmacro 2019/12/03 v1.6 Let assignment for LaTeX macros (HO)
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/auxhook\auxhook.sty
+Package: auxhook 2019-12-17 v1.6 Hooks for auxiliary files (HO)
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2023-11-26 v2.56 Cross-referencing by name of section
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count283
+) (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count284
+)
+\@linkdim=\dimen172
+\Hy@linkcounter=\count285
+\Hy@pagecounter=\count286
+ (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2023-11-26 v7.01g Hyperref: PDFDocEncoding definition (HO)
+Now handling font encoding PD1 ...
+... no UTF-8 mapping file for font encoding PD1
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count287
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2023-11-26 v7.01g Hyperref: PDF Unicode definition (HO)
+Now handling font encoding PU ...
+... no UTF-8 mapping file for font encoding PU
+)
+Package hyperref Info: Hyper figures OFF on input line 4181.
+Package hyperref Info: Link nesting OFF on input line 4186.
+Package hyperref Info: Hyper index ON on input line 4189.
+Package hyperref Info: Plain pages OFF on input line 4196.
+Package hyperref Info: Backreferencing OFF on input line 4201.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4448.
+\c@Hy@tempcnt=\count288
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip16
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4786.
+\XeTeXLinkMargin=\dimen173
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count289
+\Field@Width=\dimen174
+\Fld@charsize=\dimen175
+Package hyperref Info: Hyper figures OFF on input line 6065.
+Package hyperref Info: Link nesting OFF on input line 6070.
+Package hyperref Info: Hyper index ON on input line 6073.
+Package hyperref Info: backreferencing OFF on input line 6080.
+Package hyperref Info: Link coloring OFF on input line 6085.
+Package hyperref Info: Link coloring with OCG OFF on input line 6090.
+Package hyperref Info: PDF/A mode OFF on input line 6095.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
+package with kernel methods
+)
+\Hy@abspage=\count290
+\c@Item=\count291
+\c@Hfootnote=\count292
+)
+Package hyperref Info: Driver (autodetected): hpdftex.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+File: hpdftex.def 2023-11-26 v7.01g Hyperref driver for pdfTeX
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\atveryend-ltx.sty
+Package: atveryend-ltx 2020/08/19 v1.0a Emulation of the original atveryend pac
+kage
+with kernel methods
+)
+\Fld@listcount=\count293
+\c@bookmark@seq@number=\count294
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip58
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip59
+\f@nch@offset@elh=\skip60
+\f@nch@offset@erh=\skip61
+\f@nch@offset@olh=\skip62
+\f@nch@offset@orh=\skip63
+\f@nch@offset@elf=\skip64
+\f@nch@offset@erf=\skip65
+\f@nch@offset@olf=\skip66
+\f@nch@offset@orf=\skip67
+\f@nch@height=\skip68
+\f@nch@footalignment=\skip69
+\f@nch@widthL=\skip70
+\f@nch@widthC=\skip71
+\f@nch@widthR=\skip72
+\@temptokenb=\toks24
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
+Package: titlesec 2025/01/04 v2.17 Sectioning titles
+\ttl@box=\box60
+\beforetitleunit=\skip73
+\aftertitleunit=\skip74
+\ttl@plus=\dimen176
+\ttl@minus=\dimen177
+\ttl@toksa=\toks25
+\titlewidth=\dimen178
+\titlewidthlast=\dimen179
+\titlewidthfirst=\dimen180
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/tocloft\tocloft.sty
+Package: tocloft 2017/08/31 v2.3i parameterised ToC, etc., typesetting
+Package tocloft Info: The document has chapter divisions on input line 51.
+\cftparskip=\skip75
+\cftbeforetoctitleskip=\skip76
+\cftaftertoctitleskip=\skip77
+\cftbeforepartskip=\skip78
+\cftpartnumwidth=\skip79
+\cftpartindent=\skip80
+\cftbeforechapskip=\skip81
+\cftchapindent=\skip82
+\cftchapnumwidth=\skip83
+\cftbeforesecskip=\skip84
+\cftsecindent=\skip85
+\cftsecnumwidth=\skip86
+\cftbeforesubsecskip=\skip87
+\cftsubsecindent=\skip88
+\cftsubsecnumwidth=\skip89
+\cftbeforesubsubsecskip=\skip90
+\cftsubsubsecindent=\skip91
+\cftsubsubsecnumwidth=\skip92
+\cftbeforeparaskip=\skip93
+\cftparaindent=\skip94
+\cftparanumwidth=\skip95
+\cftbeforesubparaskip=\skip96
+\cftsubparaindent=\skip97
+\cftsubparanumwidth=\skip98
+\cftbeforeloftitleskip=\skip99
+\cftafterloftitleskip=\skip100
+\cftbeforefigskip=\skip101
+\cftfigindent=\skip102
+\cftfignumwidth=\skip103
+\c@lofdepth=\count295
+\c@lotdepth=\count296
+\cftbeforelottitleskip=\skip104
+\cftafterlottitleskip=\skip105
+\cftbeforetabskip=\skip106
+\cfttabindent=\skip107
+\cfttabnumwidth=\skip108
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count297
+\float@exts=\toks26
+\float@box=\box61
+\@float@everytoks=\toks27
+\@floatcapt=\box62
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen181
+\captionmargin=\dimen182
+\caption@leftmargin=\dimen183
+\caption@rightmargin=\dimen184
+\caption@width=\dimen185
+\caption@indent=\dimen186
+\caption@parindent=\dimen187
+\caption@hangindent=\dimen188
+Package caption Info: Standard document class detected.
+)
+\c@caption@flags=\count298
+\c@continuedfloat=\count299
+Package caption Info: float package is loaded.
+Package caption Info: hyperref package is loaded.
+Package caption Info: listings package is loaded.
+Package caption Info: longtable package is loaded.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/caption\subcaption.sty
+Package: subcaption 2023/07/28 v1.6b Sub-captions (AR)
+Package caption Info: New subtype `subfigure' on input line 238.
+\c@subfigure=\count300
+Package caption Info: New subtype `subtable' on input line 238.
+\c@subtable=\count301
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip109
+\enit@outerparindent=\dimen189
+\enit@toks=\toks28
+\enit@inbox=\box63
+\enit@count@id=\count302
+\enitdp@description=\count303
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: tabularx 2023/07/08 v2.11c `tabularx' package (DPC)
+\TX@col@width=\dimen190
+\TX@old@table=\dimen191
+\TX@old@col=\dimen192
+\TX@target=\dimen193
+\TX@delta=\dimen194
+\TX@cols=\count304
+\TX@ftn=\toks29
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nome
+tadata.sty
+Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
+F (HO)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
+)
+Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.s
+ty
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+common.tex
+\pgfutil@everybye=\toks30
+\pgfutil@tempdima=\dimen195
+\pgfutil@tempdimb=\dimen196
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+latex.def
+\pgfutil@abb=\box64
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.c
+ode.tex
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2023-01-15 v3.1.10 (3.1.10)
+))
+Package: pgf 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.s
+ty
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.s
+ty
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+.code.tex
+Package: pgfsys 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex
+\pgfkeys@pathtoks=\toks31
+\pgfkeys@temptoks=\toks32
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeysl
+ibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks33
+))
+\pgf@x=\dimen197
+\pgf@y=\dimen198
+\pgf@xa=\dimen199
+\pgf@ya=\dimen256
+\pgf@xb=\dimen257
+\pgf@yb=\dimen258
+\pgf@xc=\dimen259
+\pgf@yc=\dimen260
+\pgf@xd=\dimen261
+\pgf@yd=\dimen262
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count305
+\c@pgf@countb=\count306
+\c@pgf@countc=\count307
+\c@pgf@countd=\count308
+\t@pgf@toka=\toks34
+\t@pgf@tokb=\toks35
+\t@pgf@tokc=\toks36
+\pgf@sys@id@count=\count309
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cf
+g
+File: pgf.cfg 2023-01-15 v3.1.10 (3.1.10)
+)
+Driver file for pgf: pgfsys-pdftex.def
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-pdftex.def
+File: pgfsys-pdftex.def 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-common-pdf.def
+File: pgfsys-common-pdf.def 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+softpath.code.tex
+File: pgfsyssoftpath.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfsyssoftpath@smallbuffer@items=\count310
+\pgfsyssoftpath@bigbuffer@items=\count311
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+protocol.code.tex
+File: pgfsysprotocol.code.tex 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+.code.tex
+Package: pgfcore 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.c
+ode.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser
+.code.tex
+\pgfmath@dimen=\dimen263
+\pgfmath@count=\count312
+\pgfmath@box=\box65
+\pgfmath@toks=\toks37
+\pgfmath@stack@operand=\toks38
+\pgfmath@stack@operation=\toks39
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.basic.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.trigonometric.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.random.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.comparison.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.base.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.round.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.misc.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.integerarithmetics.code.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.c
+ode.tex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.
+code.tex
+\c@pgfmathroundto@lastzeros=\count313
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.t
+ex)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+points.code.tex
+File: pgfcorepoints.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@picminx=\dimen264
+\pgf@picmaxx=\dimen265
+\pgf@picminy=\dimen266
+\pgf@picmaxy=\dimen267
+\pgf@pathminx=\dimen268
+\pgf@pathmaxx=\dimen269
+\pgf@pathminy=\dimen270
+\pgf@pathmaxy=\dimen271
+\pgf@xx=\dimen272
+\pgf@xy=\dimen273
+\pgf@yx=\dimen274
+\pgf@yy=\dimen275
+\pgf@zx=\dimen276
+\pgf@zy=\dimen277
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@path@lastx=\dimen278
+\pgf@path@lasty=\dimen279
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathusage.code.tex
+File: pgfcorepathusage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@shorten@end@additional=\dimen280
+\pgf@shorten@start@additional=\dimen281
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+scopes.code.tex
+File: pgfcorescopes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfpic=\box66
+\pgf@hbox=\box67
+\pgf@layerbox@main=\box68
+\pgf@picture@serial@count=\count314
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+graphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgflinewidth=\dimen282
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transformations.code.tex
+File: pgfcoretransformations.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@pt@x=\dimen283
+\pgf@pt@y=\dimen284
+\pgf@pt@temp=\dimen285
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+quick.code.tex
+File: pgfcorequick.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+objects.code.tex
+File: pgfcoreobjects.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+arrows.code.tex
+File: pgfcorearrows.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfarrowsep=\dimen286
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+shade.code.tex
+File: pgfcoreshade.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@max=\dimen287
+\pgf@sys@shading@range@num=\count315
+\pgf@shadingcount=\count316
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+image.code.tex
+File: pgfcoreimage.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+external.code.tex
+File: pgfcoreexternal.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfexternal@startupbox=\box69
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+layers.code.tex
+File: pgfcorelayers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transparency.code.tex
+File: pgfcoretransparency.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+patterns.code.tex
+File: pgfcorepatterns.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+rdf.code.tex
+File: pgfcorerdf.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodules
+hapes.code.tex
+File: pgfmoduleshapes.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfnodeparttextbox=\box70
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulep
+lot.code.tex
+File: pgfmoduleplot.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-0-65.sty
+Package: pgfcomp-version-0-65 2023-01-15 v3.1.10 (3.1.10)
+\pgf@nodesepstart=\dimen288
+\pgf@nodesepend=\dimen289
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-1-18.sty
+Package: pgfcomp-version-1-18 2023-01-15 v3.1.10 (3.1.10)
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.st
+y
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.c
+ode.tex
+Package: pgffor 2023-01-15 v3.1.10 (3.1.10)
+\pgffor@iter=\dimen290
+\pgffor@skip=\dimen291
+\pgffor@stack=\toks40
+\pgffor@toks=\toks41
+))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+\tikz.code.tex
+Package: tikz 2023-01-15 v3.1.10 (3.1.10)
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgf@plot@mark@count=\count317
+\pgfplotmarksize=\dimen292
+)
+\tikz@lastx=\dimen293
+\tikz@lasty=\dimen294
+\tikz@lastxsaved=\dimen295
+\tikz@lastysaved=\dimen296
+\tikz@lastmovetox=\dimen297
+\tikz@lastmovetoy=\dimen298
+\tikzleveldistance=\dimen299
+\tikzsiblingdistance=\dimen300
+\tikz@figbox=\box71
+\tikz@figbox@bg=\box72
+\tikz@tempbox=\box73
+\tikz@tempbox@bg=\box74
+\tikztreelevel=\count318
+\tikznumberofchildren=\count319
+\tikznumberofcurrentchild=\count320
+\tikz@fig@count=\count321
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulem
+atrix.code.tex
+File: pgfmodulematrix.code.tex 2023-01-15 v3.1.10 (3.1.10)
+\pgfmatrixcurrentrow=\count322
+\pgfmatrixcurrentcolumn=\count323
+\pgf@matrix@numberofcolumns=\count324
+)
+\tikz@expandcount=\count325
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2023-01-15 v3.1.10 (3.1.10)
+)))
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\@emptytoks=\toks42
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+Package hyperref Info: Option `colorlinks' set `true' on input line 73.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdft
+ex.def
+File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
+\l__color_backend_stack_int=\count326
+\l__pdf_internal_box=\box75
+) (SG_Technologies_POS_Reengineering_Report.aux)
+\openout1 = `SG_Technologies_POS_Reengineering_Report.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 95.
+LaTeX Font Info:    ... okay on input line 95.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: pdftex
+*geometry* verbose mode - [ preamble ] result:
+* driver: pdftex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(85.35826pt, 688.5567pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=688.5567pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-26.91173pt
+* \headheight=15.0pt
+* \headsep=25.0pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=35.0pt
+* \marginparsep=10.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidefalse
+* \@mparswitchfalse
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mki
+i
+[Loading MPS to PDF converter (version 2006.09.02).]
+\scratchcounter=\count327
+\scratchdimen=\dimen301
+\scratchbox=\box76
+\nofMPsegments=\count328
+\nofMParguments=\count329
+\everyMPshowfont=\toks43
+\MPscratchCnt=\count330
+\MPscratchDim=\dimen302
+\MPnumerator=\count331
+\makeMPintoPDFobject=\count332
+\everyMPtoPDFconversion=\toks44
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-ba
+se.sty
+Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
+85.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cf
+g
+File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
+))
+\c@lstlisting=\count333
+Package hyperref Info: Link coloring ON on input line 95.
+ (SG_Technologies_POS_Reengineering_Report.out)
+(SG_Technologies_POS_Reengineering_Report.out)
+\@outlinefile=\write4
+\openout4 = `SG_Technologies_POS_Reengineering_Report.out'.
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: End \AtBeginDocument code.
+<../re-engineered system diagrams/Comparison Legacy vs Reengineered Architectur
+e.png, id=770, 2919.90875pt x 922.44624pt>
+File: ../re-engineered system diagrams/Comparison Legacy vs Reengineered Archit
+ecture.png Graphic file (type png)
+<use ../re-engineered system diagrams/Comparison Legacy vs Reengineered Archite
+cture.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Comparison Legacy vs 
+Reengineered Architecture.png  used on input line 106.
+(pdftex.def)             Requested size: 182.09486pt x 57.52606pt.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 112
+.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 112
+.
+
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+[1
+
+{C:/Users/DELL/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <../re-enginee
+red system diagrams/Comparison Legacy vs Reengineered Architecture.png>]
+(SG_Technologies_POS_Reengineering_Report.toc
+pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has 
+been already used, duplicate ignored
+<to be read again> 
+                   \relax 
+l.40 ...mell Rectifications}{29}{subsection.4.7.2}
+                                                  % [1] [2] [3] [4])
+\tf@toc=\write5
+\openout5 = `SG_Technologies_POS_Reengineering_Report.toc'.
+
+ [5]
+(SG_Technologies_POS_Reengineering_Report.lof)
+\tf@lof=\write6
+\openout6 = `SG_Technologies_POS_Reengineering_Report.lof'.
+
+ [6]
+(SG_Technologies_POS_Reengineering_Report.lot [7])
+\tf@lot=\write7
+\openout7 = `SG_Technologies_POS_Reengineering_Report.lot'.
+
+ [8]
+Chapter 1.
+[9
+
+] [10]
+Chapter 2.
+
+Underfull \hbox (badness 1590) in paragraph at lines 255--256
+[]|\T1/cmr/m/n/12 Inventory man-age-ment (Sin-gle-
+ []
+
+[11
+
+]
+<../legacy diagrams/Legacy System Architecture Diagram.png, id=1157, 2608.74625
+pt x 3136.71875pt>
+File: ../legacy diagrams/Legacy System Architecture Diagram.png Graphic file (t
+ype png)
+<use ../legacy diagrams/Legacy System Architecture Diagram.png>
+Package pdftex.def Info: ../legacy diagrams/Legacy System Architecture Diagram.
+png  used on input line 297.
+(pdftex.def)             Requested size: 400.84854pt x 481.9745pt.
+ [12]
+LaTeX Font Info:    Trying to load font information for T1+cmtt on input line 3
+04.
+ (C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/base\t1cmtt.fd
+File: t1cmtt.fd 2023/04/13 v2.5m Standard LaTeX font definitions
+) [13 <../legacy diagrams/Legacy System Architecture Diagram.png>] [14]
+Chapter 3.
+
+Overfull \hbox (1.59433pt too wide) in paragraph at lines 400--400
+[]\T1/cmtt/m/n/12 +---- ARCHITECTURE.md                                # System
+ architecture[] 
+ []
+
+
+Overfull \hbox (1.59433pt too wide) in paragraph at lines 400--400
+[]\T1/cmtt/m/n/12 +---- DIAGRAMS.md                                    # All sy
+stem diagrams[] 
+ []
+
+[15
+
+] [16]
+Chapter 4.
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on i
+nput line 446.
+
+[17
+
+]
+<../legacy diagrams/Legacy ActivityWorkflow Diagram - Sale Transaction.png, id=
+1200, 2104.86375pt x 8760.73pt>
+File: ../legacy diagrams/Legacy ActivityWorkflow Diagram - Sale Transaction.png
+ Graphic file (type png)
+<use ../legacy diagrams/Legacy ActivityWorkflow Diagram - Sale Transaction.png>
+
+Package pdftex.def Info: ../legacy diagrams/Legacy ActivityWorkflow Diagram - S
+ale Transaction.png  used on input line 497.
+(pdftex.def)             Requested size: 124.07025pt x 516.39735pt.
+ [18] [19 <../legacy diagrams/Legacy ActivityWorkflow Diagram - Sale Transactio
+n.png>]
+<../legacy diagrams/Legacy ActivityWorkflow Diagram - Rental Transaction.png, i
+d=1231, 1856.9375pt x 5226.52625pt>
+File: ../legacy diagrams/Legacy ActivityWorkflow Diagram - Rental Transaction.p
+ng Graphic file (type png)
+<use ../legacy diagrams/Legacy ActivityWorkflow Diagram - Rental Transaction.pn
+g>
+Package pdftex.def Info: ../legacy diagrams/Legacy ActivityWorkflow Diagram - R
+ental Transaction.png  used on input line 517.
+(pdftex.def)             Requested size: 183.4662pt x 516.38298pt.
+ [20 <../legacy diagrams/Legacy ActivityWorkflow Diagram - Rental Transaction.p
+ng>]
+Underfull \hbox (badness 10000) in paragraph at lines 554--554
+[]|\T1/cmr/m/n/10.95 Handles auth, log-ging,
+ []
+
+
+Underfull \hbox (badness 3884) in paragraph at lines 556--556
+[]|\T1/cmr/m/n/10.95 Plain Text Pass-
+ []
+
+
+Overfull \hbox (13.50664pt too wide) in paragraph at lines 556--556
+[]|\T1/cmr/m/n/10.95 employeeDatabase.txt| 
+ []
+
+
+Underfull \hbox (badness 2088) in paragraph at lines 558--558
+[]|\T1/cmr/m/n/10.95 No In-put Val-i-da-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 560--560
+[]|\T1/cmr/m/n/10.95 Hardcoded File
+ []
+
+
+Overfull \hbox (11.76128pt too wide) in paragraph at lines 562--562
+[]|\T1/cmr/m/n/10.95 POS/POR/POH.java| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 570--570
+[]|\T1/cmr/m/n/10.95 UI + Busi-ness
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 572--572
+[]|\T1/cmr/m/n/10.95 Primitive Ob-ses-
+ []
+
+
+Overfull \hbox (14.86891pt too wide) in paragraph at lines 574--574
+[]|\T1/cmr/m/n/10.95 Transaction_Interface| 
+ []
+
+
+Underfull \hbox (badness 5189) in paragraph at lines 592--592
+[]|\T1/cmr/m/n/10.95 No Ref-er-en-tial In-
+ []
+
+
+Underfull \hbox (badness 2181) in paragraph at lines 592--592
+[]|\T1/cmr/m/n/10.95 No for-eign key re-la-tion-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 596--596
+[]|\T1/cmr/m/n/10.95 Inconsistent Date
+ []
+
+
+Overfull \hbox (19.1971pt too wide) in paragraph at lines 598--598
+[]|\T1/cmr/m/n/10.95 employeeDatabase.txt| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 600--600
+[]|\T1/cmr/m/n/10.95 Everything stored as
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 602--602
+[]|\T1/cmr/m/n/10.95 Plain Text Pass-
+ []
+
+
+Overfull \hbox (19.1971pt too wide) in paragraph at lines 602--602
+[]|\T1/cmr/m/n/10.95 employeeDatabase.txt| 
+ []
+
+
+Overfull \hbox (16.17552pt too wide) in paragraph at lines 604--604
+[]|\T1/cmr/m/n/10.95 saleInvoiceRecord.txt| 
+ []
+
+
+Underfull \hbox (badness 3954) in paragraph at lines 604--604
+[]|\T1/cmr/m/n/10.95 Item info du-pli-cated in
+ []
+
+
+Overfull \hbox (6.74141pt too wide) in paragraph at lines 606--606
+[]|\T1/cmr/m/n/10.95 employeeLogfile.txt| 
+ []
+
+
+Underfull \hbox (badness 2310) in paragraph at lines 608--608
+[]|\T1/cmr/m/n/10.95 Ambiguous Col-umn
+ []
+
+[21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33] [34] [35]
+[36] [37] [38] [39] [40] [41] [42] [43]
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+[44] [45]
+Overfull \hbox (12.09537pt too wide) in paragraph at lines 1898--1899
+[]\T1/cmr/bx/n/12 Description: \T1/cmr/m/n/12 The text files have no en-forced 
+re-la-tion-ships. Item IDs in user-Database.txt
+ []
+
+[46] [47] [48] [49]
+Overfull \hbox (4.30687pt too wide) in paragraph at lines 2166--2167
+[]\T1/cmr/bx/n/12 Description: \T1/cmr/m/n/12 The legacy sys-tem has min-i-mal 
+log-ging. Em-ployee ac-tions, data changes,
+ []
+
+[50] [51] [52]
+<../legacy diagrams/Legacy System Use Case Diagram.png, id=2537, 697.60625pt x 
+785.93625pt>
+File: ../legacy diagrams/Legacy System Use Case Diagram.png Graphic file (type 
+png)
+<use ../legacy diagrams/Legacy System Use Case Diagram.png>
+Package pdftex.def Info: ../legacy diagrams/Legacy System Use Case Diagram.png 
+ used on input line 2308.
+(pdftex.def)             Requested size: 386.96027pt x 435.95993pt.
+ [53]
+<../legacy diagrams/Legacy Class Diagram.png, id=2564, 4892.2775pt x 3854.4pt>
+File: ../legacy diagrams/Legacy Class Diagram.png Graphic file (type png)
+<use ../legacy diagrams/Legacy Class Diagram.png>
+Package pdftex.def Info: ../legacy diagrams/Legacy Class Diagram.png  used on i
+nput line 2315.
+(pdftex.def)             Requested size: 409.67946pt x 322.76756pt.
+ [54 <../legacy diagrams/Legacy System Use Case Diagram.png>]
+<../legacy diagrams/Data Flow Diagram - Level 0.png, id=2571, 1450.41875pt x 66
+8.4975pt>
+File: ../legacy diagrams/Data Flow Diagram - Level 0.png Graphic file (type png
+)
+<use ../legacy diagrams/Data Flow Diagram - Level 0.png>
+Package pdftex.def Info: ../legacy diagrams/Data Flow Diagram - Level 0.png  us
+ed on input line 2322.
+(pdftex.def)             Requested size: 341.42387pt x 157.36214pt.
+<../legacy diagrams/Data Flow Diagram - Level 1.png, id=2572, 5720.37125pt x 19
+00.09875pt>
+File: ../legacy diagrams/Data Flow Diagram - Level 1.png Graphic file (type png
+)
+<use ../legacy diagrams/Data Flow Diagram - Level 1.png>
+Package pdftex.def Info: ../legacy diagrams/Data Flow Diagram - Level 1.png  us
+ed on input line 2329.
+(pdftex.def)             Requested size: 386.93762pt x 128.52657pt.
+ [55 <../legacy diagrams/Legacy Class Diagram.png> <../legacy diagrams/Data Flo
+w Diagram - Level 0.png>] [56 <../legacy diagrams/Data Flow Diagram - Level 1.p
+ng>]
+Chapter 5.
+
+Underfull \hbox (badness 10000) in paragraph at lines 2365--2365
+[]|\T1/cmr/m/n/10.95 Total Lines of
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2365--2365
+[]|\T1/cmr/m/n/10.95 450+ lines (Man-age-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2365--2365
+[]|\T1/cmr/m/n/10.95 Modern tool-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2395--2395
+[]|\T1/cmr/m/n/10.95 Employee Man-age-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2395--2395
+[]|\T1/cmr/m/n/10.95 Inventory Man-age-
+ []
+
+[57
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 2420--2420
+[]|\T1/cmr/m/n/10.95 EmployeeManagement $\OMS/cmsy/m/n/10.95 !$
+ []
+
+[58]
+Underfull \hbox (badness 3333) in paragraph at lines 2494--2494
+[]|\T1/cmr/m/n/12 High - page.tsx han-dles
+ []
+
+
+Underfull \hbox (badness 3118) in paragraph at lines 2494--2494
+[]|\T1/cmr/m/n/12 Low - cus-tomer CRUD,
+ []
+
+
+Underfull \hbox (badness 10000) in alignment at lines 2520--2520
+[][][][] 
+ []
+
+[59] [60]
+Underfull \hbox (badness 4686) in paragraph at lines 2623--2624
+[]|\T1/cmr/m/n/10.95 Nested loops + try-
+ []
+
+
+Overfull \hbox (0.94655pt too wide) in paragraph at lines 2629--2629
+[]|\T1/cmr/m/n/10.95 EmployeeManagement.java| 
+ []
+
+[61]
+Underfull \hbox (badness 10000) in paragraph at lines 2659--2659
+[]|\T1/cmr/bx/n/10.95 Duplication
+ []
+
+
+Underfull \hbox (badness 3525) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Repeated in 8+ classes (POS,
+ []
+
+
+Underfull \hbox (badness 2027) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Temp File Han-
+ []
+
+
+Underfull \hbox (badness 6944) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 deleteTempItem() du-pli-cated in
+ []
+
+
+Underfull \hbox (badness 2538) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Eliminated - Database pro-vides
+ []
+
+
+Underfull \hbox (badness 4805) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Phone/card val-i-da-tion scat-tered
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Centralized in lib/-val-i-da-tion.ts
+ []
+
+
+Underfull \hbox (badness 5652) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 try-catch blocks re-peated with
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2659--2659
+[]|\T1/cmr/m/n/10.95 Centralized apiEr-ror() fac-tory
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2659--2659
+[]|\T1/cmr/bx/n/10.95 Duplication
+ []
+
+[62]
+Underfull \hbox (badness 10000) in paragraph at lines 2727--2727
+[]|\T1/cmr/bx/n/12 Reengineered (Type-
+ []
+
+[63]
+Underfull \hbox (badness 10000) in paragraph at lines 2785--2785
+[]|\T1/cmr/m/n/12 Structured er-ror re-sponses
+ []
+
+[64]
+Underfull \hbox (badness 10000) in paragraph at lines 2858--2858
+[]|[]\T1/cmr/m/n/12 VULNERABLE[] -
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2858--2858
+[]|[]\T1/cmr/m/n/12 STRONG[] - Zod
+ []
+
+
+Underfull \hbox (badness 1360) in paragraph at lines 2858--2858
+[]|[]\T1/cmr/m/n/12 COMPLETE[] - RBAC
+ []
+
+[65]
+Underfull \hbox (badness 3118) in paragraph at lines 2878--2878
+[]|\T1/cmr/m/n/12 package.json with ver-sion
+ []
+
+[66]
+Overfull \hbox (2.50761pt too wide) in paragraph at lines 2908--2908
+[]|\T1/cmr/bx/n/10.95 Reengineered| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2910--2910
+[]|\T1/cmr/m/n/10.95 Cyclomatic Com-plex-ity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2912--2912
+[]|\T1/cmr/m/n/10.95 Cognitive Com-plex-ity
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2924--2925
+[]|\T1/cmr/m/n/10.95 Significantly im-
+ []
+
+
+Overfull \hbox (0.90866pt too wide) in paragraph at lines 2926--2926
+[]|\T1/cmr/m/n/10.95 Comprehensive| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2926--2927
+[]|\T1/cmr/m/n/10.95 Significantly im-
+ []
+
+
+Overfull \hbox (1.70654pt too wide) in paragraph at lines 2943--2944
+[]\T1/cmr/bx/n/12 Enhanced Se-cu-rity\T1/cmr/m/n/12 : All 6 crit-i-cal se-cu-ri
+ty vul-ner-a-bil-i-ties ad-dressed through proper
+ []
+
+[67] [68]
+Chapter 6.
+[69
+
+] [70] [71] [72]
+Chapter 7.
+[73
+
+]
+<../re-engineered system diagrams/ERD Database Schema Diagram.png, id=2959, 333
+1.44624pt x 2671.9825pt>
+File: ../re-engineered system diagrams/ERD Database Schema Diagram.png Graphic 
+file (type png)
+<use ../re-engineered system diagrams/ERD Database Schema Diagram.png>
+Package pdftex.def Info: ../re-engineered system diagrams/ERD Database Schema D
+iagram.png  used on input line 3212.
+(pdftex.def)             Requested size: 409.66888pt x 328.57443pt.
+ [74 <../re-engineered system diagrams/ERD Database Schema Diagram.png>]
+[75]
+Underfull \hbox (badness 10000) in paragraph at lines 3343--3344
+[]|\T1/cmr/m/n/12 true if from rental-
+ []
+
+[76] [77] [78]
+Chapter 8.
+[79
+
+]
+<../re-engineered system diagrams/New System Architecture Diagram.png, id=3064,
+ 5424.265pt x 2081.7775pt>
+File: ../re-engineered system diagrams/New System Architecture Diagram.png Grap
+hic file (type png)
+<use ../re-engineered system diagrams/New System Architecture Diagram.png>
+Package pdftex.def Info: ../re-engineered system diagrams/New System Architectu
+re Diagram.png  used on input line 3534.
+(pdftex.def)             Requested size: 409.69919pt x 157.23836pt.
+ [80]
+<../re-engineered system diagrams/MVC Layered Architecture Diagram.png, id=3069
+, 6902.78876pt x 1938.24126pt>
+File: ../re-engineered system diagrams/MVC Layered Architecture Diagram.png Gra
+phic file (type png)
+<use ../re-engineered system diagrams/MVC Layered Architecture Diagram.png>
+Package pdftex.def Info: ../re-engineered system diagrams/MVC Layered Architect
+ure Diagram.png  used on input line 3543.
+(pdftex.def)             Requested size: 409.62036pt x 115.01772pt.
+ [81 <../re-engineered system diagrams/New System Architecture Diagram.png> <..
+/re-engineered system diagrams/MVC Layered Architecture Diagram.png>]
+<../re-engineered system diagrams/Component Diagram.png, id=3076, 3473.97874pt 
+x 1497.595pt>
+File: ../re-engineered system diagrams/Component Diagram.png Graphic file (type
+ png)
+<use ../re-engineered system diagrams/Component Diagram.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Component Diagram.png
+  used on input line 3600.
+(pdftex.def)             Requested size: 409.70331pt x 176.6187pt.
+
+[82]
+<../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - Sale 
+Transaction.png, id=3081, 3389.66376pt x 6512.33pt>
+File: ../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - 
+Sale Transaction.png Graphic file (type png)
+<use ../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - S
+ale Transaction.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Reengineered Activity
+Workflow Diagram - Sale Transaction.png  used on input line 3667.
+(pdftex.def)             Requested size: 250.85188pt x 481.94463pt.
+ [83 <../re-engineered system diagrams/Component Diagram.png>]
+<../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - Renta
+l Transaction.png, id=3087, 1169.36874pt x 7746.9425pt>
+File: ../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - 
+Rental Transaction.png Graphic file (type png)
+<use ../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - R
+ental Transaction.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Reengineered Activity
+Workflow Diagram - Rental Transaction.png  used on input line 3674.
+(pdftex.def)             Requested size: 72.74634pt x 481.93677pt.
+ [84 <../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - 
+Sale Transaction.png>]
+<../re-engineered system diagrams/Sequence Diagram - Login Flow.png, id=3094, 9
+18.43124pt x 841.1425pt>
+File: ../re-engineered system diagrams/Sequence Diagram - Login Flow.png Graphi
+c file (type png)
+<use ../re-engineered system diagrams/Sequence Diagram - Login Flow.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Sequence Diagram - Lo
+gin Flow.png  used on input line 3683.
+(pdftex.def)             Requested size: 386.95772pt x 354.39407pt.
+ [85 <../re-engineered system diagrams/Reengineered ActivityWorkflow Diagram - 
+Rental Transaction.png>]
+<../re-engineered system diagrams/Sequence Diagram - Sale Transaction.png, id=3
+100, 1119.18124pt x 1222.5675pt>
+File: ../re-engineered system diagrams/Sequence Diagram - Sale Transaction.png 
+Graphic file (type png)
+<use ../re-engineered system diagrams/Sequence Diagram - Sale Transaction.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Sequence Diagram - Sa
+le Transaction.png  used on input line 3690.
+(pdftex.def)             Requested size: 409.71878pt x 447.56725pt.
+ [86 <../re-engineered system diagrams/Sequence Diagram - Login Flow.png>]
+<../re-engineered system diagrams/Reengineered ClassModule Diagram.png, id=3106
+, 6050.605pt x 1931.215pt>
+File: ../re-engineered system diagrams/Reengineered ClassModule Diagram.png Gra
+phic file (type png)
+<use ../re-engineered system diagrams/Reengineered ClassModule Diagram.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Reengineered ClassMod
+ule Diagram.png  used on input line 3699.
+(pdftex.def)             Requested size: 409.6446pt x 130.7492pt.
+ [87 <../re-engineered system diagrams/Sequence Diagram - Sale Transaction.png>
+] [88 <../re-engineered system diagrams/Reengineered ClassModule Diagram.png>]
+Chapter 9.
+
+Underfull \hbox (badness 2343) in paragraph at lines 3763--3763
+[]|\T1/cmr/m/n/10.95 Recover de-sign pat-terns, work-flows, iden-tify
+ []
+
+[89
+
+] [90]
+Overfull \hbox (4.6003pt too wide) in paragraph at lines 3863--3863
+[]|\T1/cmr/bx/n/12 Likelihood| 
+ []
+
+
+Overfull \hbox (4.6003pt too wide) in paragraph at lines 3867--3867
+[]|\T1/cmr/bx/n/12 Likelihood| 
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3872--3872
+[]|\T1/cmr/m/n/12 Functionality
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3872--3873
+[]|\T1/cmr/m/n/12 Comprehensive test-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3872--3873
+\T1/cmr/m/n/12 ing, fea-ture par-ity
+ []
+
+
+Underfull \hbox (badness 1242) in paragraph at lines 3874--3874
+[]|\T1/cmr/m/n/12 Performance Is-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3874--3875
+[]|\T1/cmr/m/n/12 Database in-dex-ing,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3874--3875
+\T1/cmr/m/n/12 query op-ti-miza-tion,
+ []
+
+
+Underfull \hbox (badness 7576) in paragraph at lines 3878--3878
+[]|\T1/cmr/m/n/12 Medium - Train-ing
+ []
+
+
+Underfull \hbox (badness 4479) in paragraph at lines 3878--3879
+[]|\T1/cmr/m/n/12 Intuitive UI de-sign,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3880--3880
+[]|\T1/cmr/m/n/12 Browser Com-
+ []
+
+
+Underfull \hbox (badness 2293) in paragraph at lines 3880--3881
+\T1/cmr/m/n/12 port, re-spon-sive de-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3882--3882
+[]|\T1/cmr/m/n/12 Database Cor-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 3882--3883
+[]|\T1/cmr/m/n/12 Regular back-ups,
+ []
+
+
+Underfull \hbox (badness 1107) in paragraph at lines 3884--3885
+[]|\T1/cmr/m/n/12 Strict fea-ture par-ity,
+ []
+
+[91]
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+(C:\Users\DELL\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+File: lstlang1.sty 2023/02/27 1.9 listings language file
+)
+[92]
+Chapter 10.
+[93
+
+] [94] [95] [96] [97] [98] [99] [100] [101] [102] [103] [104] [105] [106]
+[107] [108]
+Chapter 11.
+
+Overfull \hbox (4.6003pt too wide) in paragraph at lines 4781--4781
+[]|\T1/cmr/bx/n/12 Likelihood| 
+ []
+
+
+Underfull \hbox (badness 2941) in paragraph at lines 4781--4782
+[]|\T1/cmr/bx/n/12 Mitigation Strat-
+ []
+
+
+Overfull \hbox (4.6003pt too wide) in paragraph at lines 4785--4785
+[]|\T1/cmr/bx/n/12 Likelihood| 
+ []
+
+
+Underfull \hbox (badness 2941) in paragraph at lines 4785--4786
+[]|\T1/cmr/bx/n/12 Mitigation Strat-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4788--4789
+[]|\T1/cmr/m/n/12 Multiple back-ups,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4788--4789
+\T1/cmr/m/n/12 staged mi-gra-tion,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4790--4790
+[]|\T1/cmr/m/n/12 Security
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4790--4791
+\T1/cmr/m/n/12 bcrypt hash-ing,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4790--4791
+\T1/cmr/m/n/12 in-put val-i-da-tion,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4792--4792
+[]|\T1/cmr/m/n/12 Functionality
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4792--4793
+\T1/cmr/m/n/12 list, com-pre-hen-sive
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4794--4794
+[]|\T1/cmr/m/n/12 Performance
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4794--4795
+[]|\T1/cmr/m/n/12 Database in-dex-ing,
+ []
+
+
+Underfull \hbox (badness 5878) in paragraph at lines 4794--4795
+\T1/cmr/m/n/12 query op-ti-miza-tion,
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4796--4796
+[]|\T1/cmr/m/n/12 Browser In-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4798--4798
+[]|\T1/cmr/m/n/12 Database
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4800--4800
+[]|\T1/cmr/m/n/12 User Adop-
+ []
+
+
+Underfull \hbox (badness 7203) in paragraph at lines 4800--4800
+[]|\T1/cmr/m/n/12 Staff re-sis-tance to
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 4802--4802
+[]|\T1/cmr/m/n/12 Deployment
+ []
+
+[109
+
+] [110] [111] [112] [113]
+Chapter 12.
+File: ../re-engineered system diagrams/Comparison Legacy vs Reengineered Archit
+ecture.png Graphic file (type png)
+<use ../re-engineered system diagrams/Comparison Legacy vs Reengineered Archite
+cture.png>
+Package pdftex.def Info: ../re-engineered system diagrams/Comparison Legacy vs 
+Reengineered Architecture.png  used on input line 5064.
+(pdftex.def)             Requested size: 409.72008pt x 129.43716pt.
+
+Underfull \hbox (badness 2393) in paragraph at lines 5086--5087
+[]|\T1/cmr/m/n/10.95 Clear - Pre-sen-ta-tion, API,
+ []
+
+[114
+
+]
+Underfull \hbox (badness 10000) in paragraph at lines 5137--5137
+[]|\T1/cmr/bx/n/10.95 Reengineered Com-po-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5141--5141
+[]|\T1/cmr/bx/n/10.95 Reengineered Com-po-
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5152--5152
+[]|\T1/cmr/m/n/10.95 sale/, rental/, re-turn/-
+ []
+
+[115]
+Underfull \hbox (badness 10000) in paragraph at lines 5232--5232
+[]|\T1/cmr/m/n/12 Shared util-i-ties + sep-a-rate
+ []
+
+[116] [117] [118]
+Chapter 13.
+
+Overfull \hbox (7.3208pt too wide) in alignment at lines 5337--5342
+ [] [] [] [] 
+ []
+
+
+Overfull \hbox (7.3208pt too wide) in alignment at lines 5342--5346
+ [] [] [] [] 
+ []
+
+
+Underfull \hbox (badness 1377) in paragraph at lines 5347--5347
+[]|\T1/cmr/m/n/12 Code as-set in-ven-
+ []
+
+
+Underfull \hbox (badness 1163) in paragraph at lines 5347--5348
+[]|\T1/cmr/m/n/12 UI com-po-nent in-
+ []
+
+
+Underfull \hbox (badness 2096) in paragraph at lines 5351--5351
+[]|\T1/cmr/m/n/12 Business logic re-
+ []
+
+
+Overfull \hbox (7.3208pt too wide) in alignment at lines 5346--5359
+ [] [] [] [] 
+ []
+
+[119
+
+] [120]
+Underfull \hbox (badness 1783) in paragraph at lines 5468--5468
+\T1/cmr/m/n/12 2. Re-place In-her-i-tance with
+ []
+
+
+Underfull \hbox (badness 1675) in paragraph at lines 5468--5468
+\T1/cmr/m/n/12 2. Im-ple-ment Cus-tom Auth
+ []
+
+[121] [122]
+Chapter 14.
+[123
+
+] [124] [125]
+Appendix A.
+[126
+
+] [127]
+Appendix B.
+[128
+
+] [129]
+Appendix C.
+[130
+
+] [131] [132]
+Underfull \hbox (badness 10000) in paragraph at lines 5862--5863
+[]\T1/cmr/m/n/12 Microsoft. (2024). \T1/cmr/m/it/12 Type-Script Doc-u-men-ta-ti
+on\T1/cmr/m/n/12 . Re-trieved from
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 5868--5869
+[]\T1/cmr/m/n/12 Tailwind Labs. (2024). \T1/cmr/m/it/12 Tail-wind CSS Doc-u-men
+-ta-tion\T1/cmr/m/n/12 . Re-trieved from
+ []
+
+[133
+
+] (SG_Technologies_POS_Reengineering_Report.aux)
+ ***********
+LaTeX2e <2023-11-01> patch level 1
+L3 programming layer <2024-01-04>
+ ***********
+
+
+LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
+
+Package rerunfilecheck Info: File `SG_Technologies_POS_Reengineering_Report.out
+' has not changed.
+(rerunfilecheck)             Checksum: 0E655B99F70BF4E24191B87B94D58AE2;35487.
+ ) 
+Here is how much of TeX's memory you used:
+ 29340 strings out of 474486
+ 530689 string characters out of 5744227
+ 2707542 words of memory out of 5000000
+ 48365 multiletter control sequences out of 15000+600000
+ 575936 words of font info for 77 fonts, out of 8000000 for 9000
+ 1141 hyphenation exceptions out of 8191
+ 84i,13n,87p,496b,2014s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1
+200.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\
+ecbx1095.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dp
+i600\ectt1000.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
+ec/dpi600\ecrm0600.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jkna
+ppen/ec/dpi600\ectt1200.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour
+/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts/pk/l
+jfour/jknappen/ec/dpi600\tcrm1200.pk> <C:\Users\DELL\AppData\Local\MiKTeX\fonts
+/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\DELL\AppData\Local\MiKTeX\
+fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1440.pk> <C:\Users\DELL\AppData\Local\Mi
+KTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\DELL\AppData\Loc
+al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\DELL\AppDat
+a\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1728.pk> <C:\Users\DELL\A
+ppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1728.pk> <C:\Users\D
+ELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm2074.pk> <C:\Us
+ers\DELL\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx2488.pk><C
+:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi1
+0.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/
+cm/cmmi12.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/public/a
+msfonts/cm/cmsy10.pfb><C:/Users/DELL/AppData/Local/Programs/MiKTeX/fonts/type1/
+public/amsfonts/symbols/msam10.pfb>
+Output written on SG_Technologies_POS_Reengineering_Report.pdf (134 pages, 6180
+943 bytes).
+PDF statistics:
+ 5537 PDF objects out of 6186 (max. 8388607)
+ 2843 named destinations out of 2984 (max. 500000)
+ 1626 words of extra memory for PDF output out of 10000 (max. 10000000)
+
